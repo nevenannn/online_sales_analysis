@@ -14,7 +14,7 @@ class Cart:
         for product in self.cart_items:
             total += product.price * product.quantity
             
-            return total
+        return total
         
     def display_cart(self):
         for product in self.cart_items:
