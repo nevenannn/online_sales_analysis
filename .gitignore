@@ -1,0 +1,12 @@
+# Poverljivi konfiguracioni podaci
+config.json
+
+# Snimci ekrana za prodaju zadatka
+screenshots/
+
+# Python privremene datoteke
+__pycache__/
+*.py[cod]
+
+# Virtuelno okruzenje
+.venv/
